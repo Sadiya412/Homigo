@@ -1,2 +1,29 @@
 listing_id,property_name,campus_name,locality,distance_km,accommodation_type,room_type,sharing_capacity,monthly_rent,deposit,food_available,wifi_available,laundry_available,attached_bathroom,electricity_included,furnishing,source,verification_status,availability_status
-1,Example Stays PG,Central Campus,SG Palya,0.6,PG,Double,2,9500,19000,Yes,Yes,Yes,Yes,No,Furnished,Researched,Pending,Available
+1,Zolo Nile,Central Campus,Koramangala,,PG,Triple,3,12099,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+2,Zen Zone,Central Campus,SG Palya,,PG,Double,2,12000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+3,73 House of Zisk Ladies Accommodation,Central Campus,SG Palya,,PG,Double,2,13500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+4,Pelagia Palace,Central Campus,SG Palya,0.16,PG,Double,2,14000,,Yes,Yes,Unknown,Yes,Unknown,Unknown,Researched,Pending,Available
+5,Pelagia Grande,Central Campus,SG Palya,,PG,Triple,3,11000,,Yes,Yes,Unknown,Yes,Unknown,Unknown,Researched,Pending,Available
+6,Zolo Spica,Bannerghatta Road Campus,Bannerghatta Main Road,0.9,PG,Double,2,15899,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+7,White Stone PG,Bannerghatta Road Campus,Bannerghatta Main Road,0.9,PG,Triple,3,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+8,Vestaa Sri Sai Paradise,Bannerghatta Road Campus,Hulimavu,1.1,PG,Double,2,7800,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+9,Safe Stay PG,Bannerghatta Road Campus,Arekere,1.4,PG,Triple,3,5750,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+10,Zolo Octans,Kengeri Campus,Kengeri,0.4,PG,Triple,3,11799,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+11,Zolo Volans,Kengeri Campus,Kengeri,0.3,PG,Double,2,14918,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+12,Zolo Starry,Yeshwanthpur Campus,Nagasandra,,PG,Double,2,12749,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+13,Zolo Vimrath,Central Campus,Koramangala,,PG,Single,1,23657,,Unknown,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
+14,Truliv Celia,Central Campus,Koramangala,,PG,Single,1,24999,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+15,Truliv Celia,Central Campus,Koramangala,,PG,Double,2,16999,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+16,Lio RB House,Central Campus,Koramangala,,PG,Double,2,12500,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+17,LIV IN OUT Girls PG,Central Campus,Koramangala 5th Block,,PG,Double,2,13500,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+18,Colive 579 Springfield,Central Campus,BTM Layout,,PG,Triple,3,7500,,No,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+19,White Stone PG,Bannerghatta Road Campus,Bannerghatta Main Road,0.9,PG,Single,1,14000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+20,White Stone PG,Bannerghatta Road Campus,Bannerghatta Main Road,0.9,PG,Double,2,7000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+21,Vestaa Sri Sai Paradise,Bannerghatta Road Campus,Hulimavu,1.1,PG,Single,1,11700,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+22,Safe Stay PG,Bannerghatta Road Campus,Arekere,1.4,PG,Double,2,6500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+23,Stanza Living Jounieh House,Bannerghatta Road Campus,BTM Layout,4.3,PG,Double,2,15099,,Yes,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
+24,Zolo Octans,Kengeri Campus,Kengeri,0.4,PG,Single,1,21799,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+25,Zolo Octans,Kengeri Campus,Kengeri,0.4,PG,Double,2,14099,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+26,Zolo Volans,Kengeri Campus,Kengeri,0.3,PG,Single,1,23758,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+27,Classic PG Accommodation,Kengeri Campus,Kumbalgodu,1.5,PG,Single,1,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+28,Classic PG Accommodation,Kengeri Campus,Kumbalgodu,1.5,PG,Triple,3,3000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
