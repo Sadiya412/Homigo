@@ -1,0 +1,2 @@
+listing_id,property_name,campus_name,locality,distance_km,accommodation_type,room_type,sharing_capacity,monthly_rent,deposit,food_available,wifi_available,laundry_available,attached_bathroom,electricity_included,furnishing,source,verification_status,availability_status
+1,Example Stays PG,Central Campus,SG Palya,0.6,PG,Double,2,9500,19000,Yes,Yes,Yes,Yes,No,Furnished,Researched,Pending,Available
