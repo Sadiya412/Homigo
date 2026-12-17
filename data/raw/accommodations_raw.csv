@@ -23,6 +23,20 @@ listing_id,property_name,campus_name,locality,distance_km,accommodation_type,roo
 22,Safe Stay PG,Bannerghatta Road Campus,Arekere,1.4,PG,Double,2,6500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
 23,Stanza Living Jounieh House,Bannerghatta Road Campus,BTM Layout,4.3,PG,Double,2,15099,,Yes,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
 24,Zolo Octans,Kengeri Campus,Kengeri,0.4,PG,Single,1,21799,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+29,Bravado House,Yeshwanthpur Campus,Nagasandra,0.45,PG,Double,2,17000,,Yes,Yes,Yes,Unknown,Unknown,Unknown,Researched,Pending,Available
+30,Tranquil House,Yeshwanthpur Campus,Nagasandra,,PG,Double,2,23000,,Yes,Yes,Yes,Unknown,Unknown,Unknown,Researched,Pending,Available
+31,Tranquil House,Yeshwanthpur Campus,Nagasandra,,PG,Single,1,40000,,Yes,Yes,Yes,Unknown,Unknown,Unknown,Researched,Pending,Available
+32,Zolo Scorpius,Yeshwanthpur Campus,Yeshwanthpur,,PG,Triple,3,12349,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+33,Zolo Ostro,Yeshwanthpur Campus,Yeshwanthpur,,PG,Double,2,10449,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+34,Zolo Platinum City,Yeshwanthpur Campus,Yeshwanthpur,,PG,Triple,3,7640,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+35,Royal PG for Gents,Yeshwanthpur Campus,Yeshwanthpur,,PG,Triple,3,6500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+36,Rayal Men's PG,Yeshwanthpur Campus,Yeshwanthpur,0.7,PG,Triple,3,5900,,Unknown,Unknown,Unknown,Yes,Unknown,Unknown,Researched,Pending,Available
+37,Mayu's Home,Yeshwanthpur Campus,Nagasandra,,PG,Double,2,14000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+38,Lara PG,Yeshwanthpur Campus,Nagasandra,0.7,PG,Triple,3,7000,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+39,Gupta PG,Yeshwanthpur Campus,Nagasandra,,PG,Triple,3,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+40,Bismarck House,Yeshwanthpur Campus,Soladevanahalli,5.5,PG,Double,2,11599,,Yes,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
+41,Managua House,Yeshwanthpur Campus,Soladevanahalli,6.1,PG,Double,2,8899,,Yes,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
+42,Padova House,Yeshwanthpur Campus,Magadi Road,6.5,PG,Double,2,8399,,Yes,Yes,Unknown,Unknown,Unknown,Furnished,Researched,Pending,Available
 25,Zolo Octans,Kengeri Campus,Kengeri,0.4,PG,Double,2,14099,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
 26,Zolo Volans,Kengeri Campus,Kengeri,0.3,PG,Single,1,23758,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
 27,Classic PG Accommodation,Kengeri Campus,Kumbalgodu,1.5,PG,Single,1,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
