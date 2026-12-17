@@ -41,3 +41,12 @@ listing_id,property_name,campus_name,locality,distance_km,accommodation_type,roo
 26,Zolo Volans,Kengeri Campus,Kengeri,0.3,PG,Single,1,23758,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
 27,Classic PG Accommodation,Kengeri Campus,Kumbalgodu,1.5,PG,Single,1,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
 28,Classic PG Accommodation,Kengeri Campus,Kumbalgodu,1.5,PG,Triple,3,3000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+43,Zolo Altair,Kengeri Campus,Kengeri,,PG,Double,2,14344,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+44,Shrihari PG,Kengeri Campus,Kengeri,,PG,Double,2,6000,,Yes,Unknown,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+45,Gupta PG,Kengeri Campus,Kengeri,,PG,Triple,3,6000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+46,Sri Balaji PG for Boys,Kengeri Campus,Kengeri,,PG,Triple,3,5500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+47,SS Comforts,Kengeri Campus,Kengeri,,PG,Triple,3,7500,,Unknown,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+48,Bed in 2 BHK Apartment,Kengeri Campus,Kumbalgodu,1.5,Shared Flat,Double,2,7800,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+49,Bed in 3 BHK Apartment,Kengeri Campus,Kumbalgodu,,Shared Flat,Double,2,9000,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+50,Maruti PG for Gents,Kengeri Campus,Kumbalgodu,,PG,Double,2,6500,,Yes,Yes,Unknown,Unknown,Unknown,Unknown,Researched,Pending,Available
+51,Pelagia Elite,Kengeri Campus,Kumbalgodu,,Hostel,Double,2,11000,,Yes,Yes,Unknown,Yes,Unknown,Unknown,Researched,Pending,Available
